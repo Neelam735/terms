@@ -99,12 +99,7 @@ on this page along with a new effective date. Material changes will be
 communicated through the App or the Play Store listing where
 reasonably possible.
 
-13. Governing Law
-These Terms are governed by the laws of India, without regard to its
-conflict-of-law principles. Any dispute arising from these Terms or
-your use of the App shall be subject to the exclusive jurisdiction of
-the courts of Bengaluru, India.
 
-14. Contact
+13. Contact
 For any questions about these Terms, please contact:
 techieneelamsrivastava@gmail.com
